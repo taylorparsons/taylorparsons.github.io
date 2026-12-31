@@ -162,3 +162,12 @@ this is not correct I built it in rust
 https://github.com/taylorparsons/selenium-mcp
 
 use this as my project not the python version
+
+## CR-20261230-1724
+
+### Metadata
+- **Date:** 2026-12-30 17:24
+- **Source:** chat
+
+### Request (verbatim):
+this is good publish it live, I already have it on the site so make sure it is not duplicated
