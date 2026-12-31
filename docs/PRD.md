@@ -35,7 +35,9 @@ GitHub Actions deploys the generated `site/` directory to GitHub Pages.
 
 ## Backlog
 
-- In progress: `20261230-athena-loop`, implementing FR-011.
+- Shipped: `20261230-athena-loop`, implementing FR-011.
+  Sources: CR-20261230-1724; D-20261230-1724.
+  Evidence: Pages run 52878536481 and `https://taylorparsons.github.io/projects/athena-skill.html`.
 
 - Shipped: `20261104-selenium-mcp`, implementing FR-010 with Taylor's Rust project.
   Sources: CR-20261104-1541, CR-20261104-1622; D-20261104-1541, D-20261104-1546, D-20261104-1623. Evidence: `scripts/build.py`, `data/credits/overview.json`, and the generated Rust project guide.

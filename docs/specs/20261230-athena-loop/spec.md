@@ -1,6 +1,9 @@
 # Athena Loop portfolio update
 
-Status: In progress
+Status: Done
+
+## Summary
+Published the Athena Loop portfolio update on the existing project page.
 
 ## Requirement
 
