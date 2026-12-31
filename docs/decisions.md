@@ -62,3 +62,12 @@ PRD: Project catalog additions
 Decision: Replace all Selenium MCP portfolio and recognition data with Taylor's Rust repository at https://github.com/taylorparsons/selenium-mcp, reviewed at main commit f07674da48494dad8d06c9cafe23da41c819d8ed. Describe the Rust MCP server, its under-30 MB idle RSS claim, optional Chroma and FFmpeg integrations, Chrome automation, Claude setup, and generic stdio MCP client registration from that revision.
 Rationale: The previous project URL resolved to an unrelated Python implementation. The user confirms their work is the Rust repository at the supplied Taylor Parsons URL.
 Alternatives considered: Retain the Python content because GitHub redirected there, rejected because it is not the user's project; describe Codex-specific configuration, deferred because the Rust README only documents Claude Code CLI and generic stdio MCP client configuration.
+
+## D-20261230-1724
+Date: 2026-12-30 17:24
+Inputs: CR-20261230-1724
+PRD: Project catalog additions
+
+Decision: Publish the approved Why, How, and What copy in the existing athena-skill guide. Update its catalog name to Athena Loop and identify it as an agent framework.
+Rationale: The portfolio already has an Athena project. Reusing its slug keeps the existing URL and setup guide and gives readers a single project entry.
+Alternatives considered: A separate announcement would duplicate the catalog entry.

@@ -13,6 +13,11 @@ GitHub Actions deploys the generated `site/` directory to GitHub Pages.
   use case, Rust setup information, and upstream recognition record. Describe
   Taylor's local browser testing MCP server and reported low idle memory use.
 
+- FR-011: Publish the Athena Loop update. (Sources: CR-20261230-1724; D-20261230-1724)
+  Publish the approved Why, How, and What copy and Claude Plugin Directory link
+  in the existing Athena guide. Identify Athena Loop as an agent framework,
+  preserve its project URL, and verify that it has one live catalog entry.
+
 ## Security and lint remediation
 
 - FR-001: HTTPS fetching. (Sources: CR-20261020-1231; D-20261020-1231)
@@ -29,6 +34,8 @@ GitHub Actions deploys the generated `site/` directory to GitHub Pages.
   and the requested security and lint scans.
 
 ## Backlog
+
+- In progress: `20261230-athena-loop`, implementing FR-011.
 
 - Shipped: `20261104-selenium-mcp`, implementing FR-010 with Taylor's Rust project.
   Sources: CR-20261104-1541, CR-20261104-1622; D-20261104-1541, D-20261104-1546, D-20261104-1623. Evidence: `scripts/build.py`, `data/credits/overview.json`, and the generated Rust project guide.
